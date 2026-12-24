@@ -64,7 +64,7 @@ If a third party (a customer, a registrar, a hosting provider) takes action agai
 
 We do not currently run a paid bug bounty program. We may add one (likely on HackerOne or YesWeHack) once SOC 2 Type II is complete. If you would like to be notified when a bounty program launches, mention it in your report.
 
-In the meantime, we offer credit, swag, and our genuine thanks. The security researchers who help us find issues are listed in [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) at their request.
+In the meantime, we offer public credit, a letter of appreciation on request, and our genuine thanks. The security researchers who help us find issues are listed in [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) at their request.
 
 ## Vulnerability data we will not collect
 
