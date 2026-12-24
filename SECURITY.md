@@ -6,7 +6,7 @@ Caiioo takes security seriously, and we believe the people who find vulnerabilit
 
 Please email **`security@caiioo.ai`**.
 
-If your report contains sensitive technical detail, you may encrypt it using our PGP key (fingerprint and ASCII-armored key linked from [caiioo.ai/security.txt](https://caiioo.ai/.well-known/security.txt) once published).
+If your report contains sensitive technical detail, you may encrypt it using our PGP key (fingerprint and ASCII-armored key linked from [caiioo.ai/.well-known/security.txt](https://caiioo.ai/.well-known/security.txt) once published).
 
 Please include, where possible:
 
