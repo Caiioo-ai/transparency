@@ -1,12 +1,12 @@
 # Security Disclosure Policy
 
-PebbleFlow takes security seriously, and we believe the people who find vulnerabilities in our products should be treated as collaborators, not adversaries. This document describes how to report a security issue, what's in scope, what to expect from us, and the safe-harbor commitments we make to good-faith researchers.
+Caiioo takes security seriously, and we believe the people who find vulnerabilities in our products should be treated as collaborators, not adversaries. This document describes how to report a security issue, what's in scope, what to expect from us, and the safe-harbor commitments we make to good-faith researchers.
 
 ## Reporting a vulnerability
 
-Please email **`security@pebbleflow.ai`**.
+Please email **`security@caiioo.ai`**.
 
-If your report contains sensitive technical detail, you may encrypt it using our PGP key (fingerprint and ASCII-armored key linked from [pebbleflow.ai/security.txt](https://pebbleflow.ai/.well-known/security.txt) once published).
+If your report contains sensitive technical detail, you may encrypt it using our PGP key (fingerprint and ASCII-armored key linked from [caiioo.ai/security.txt](https://caiioo.ai/.well-known/security.txt) once published).
 
 Please include, where possible:
 
@@ -20,19 +20,19 @@ You do not need a pre-existing relationship with us to file a report. You do not
 
 ## What's in scope
 
-- Anything in this repository (files mirrored from PebbleFlow's main codebase).
-- The PebbleFlow extension on Chromium-based browsers and Safari.
-- The PebbleFlow desktop applications (macOS, Windows, Linux).
-- The PebbleFlow mobile applications (iOS, Android).
-- The relay service at `relay.pebbleflow.ai`.
-- The website at `pebbleflow.ai` (excluding third-party embedded services).
+- Anything in this repository (files mirrored from Caiioo's main codebase).
+- The Caiioo extension on Chromium-based browsers and Safari.
+- The Caiioo desktop applications (macOS, Windows, Linux).
+- The Caiioo mobile applications (iOS, Android).
+- The relay service at `relay.caiioo.ai`.
+- The website at `caiioo.ai` (excluding third-party embedded services).
 
 ## What's out of scope
 
 - Denial-of-service issues that rely on raw traffic volume rather than a logic bug.
 - Findings on third-party services (Stripe, Cloudflare, Google APIs, Anthropic, OpenRouter, etc.) — please report those directly to the third party.
-- Social-engineering attacks against PebbleFlow employees, contractors, or users.
-- Physical attacks against PebbleFlow infrastructure, employees, or property.
+- Social-engineering attacks against Caiioo employees, contractors, or users.
+- Physical attacks against Caiioo infrastructure, employees, or property.
 - Vulnerabilities that require root or local administrative access to a user's device. (If a user is already root on their device, the threat model assumes they have access to their own data.)
 - Issues in software you have modified or in environments you do not have authorization for.
 - Reports generated solely by automated scanners without verification of impact.
@@ -55,7 +55,7 @@ We will not pursue legal action against, or support law-enforcement action again
 - Acts only against accounts and data that they own or have explicit permission to test.
 - Does not exfiltrate, retain, or share user data beyond the minimum needed to demonstrate the issue.
 - Does not deliberately degrade service availability for other users.
-- Does not perform social-engineering attacks against PebbleFlow employees or users.
+- Does not perform social-engineering attacks against Caiioo employees or users.
 - Reports the issue to us before disclosing it publicly.
 
 If a third party (a customer, a registrar, a hosting provider) takes action against you in connection with a good-faith report to us, please let us know and we will reach out to clarify on your behalf.
@@ -72,8 +72,8 @@ We will not require you to identify yourself as a condition of accepting a repor
 
 ## Contact
 
-- Security email: `security@pebbleflow.ai`
-- General contact: `hello@pebbleflow.ai`
-- Mailing address: Six Cailloux, LLC — see [pebbleflow.ai](https://pebbleflow.ai) for current address
+- Security email: `security@caiioo.ai`
+- General contact: `hello@caiioo.ai`
+- Mailing address: Six Cailloux, LLC — see [caiioo.ai](https://caiioo.ai) for current address
 
-We aim to respond to every report. If you have not heard from us within 5 business days, please re-send your report and CC `hello@pebbleflow.ai` in case the original was lost.
+We aim to respond to every report. If you have not heard from us within 5 business days, please re-send your report and CC `hello@caiioo.ai` in case the original was lost.
